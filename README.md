@@ -19,6 +19,8 @@ Windows / macOS 本地英语练习工具，支持四六级与考研英语。
 - `WithAudio` 附带四六级听力音频；`NoAudio` 不含音频，保留听力题目、原文和解析。
 - Windows 解压后双击 `CET-Practice.exe`，使用 `Stop.bat` 退出。Mac 解压后将应用拖到「应用程序」，首次打开及退出方式见 [Mac 使用说明](docs/MACOS.md)。
 
+本分支还提供适用于 Android 8.0 及以上的手机端。题库安装、听力导入和本地构建见 [Android 使用说明](docs/ANDROID.md)。
+
 包含四级 46 套、六级 76 套及考研英语 46 套，支持记录进度、错题、收藏、笔记、划词统计和阅读中英切换。考研整卷 PDF 从练习页链接下载。四六级原 PDF 可选下载 [v1.1.0 的 Optional-PDF 补充包](https://github.com/o-Sakurajimamai-o/cet-practice/releases/tag/v1.1.0)。
 
 Windows 旧版请解压到新目录，再通过「备份与恢复」迁移记录。Mac 数据保存在 `~/Library/Application Support/CET-Practice/data`，替换应用前建议先备份。分享时请发送原始发布压缩包。

@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application' version '8.9.2'
+}
+
+android {
+    namespace = 'app.cetpractice.study'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'app.cetpractice.study'
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = '1.0.0'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/studyAssets'))
+}
+
+tasks.register('prepareStudyAssets', Sync) {
+    from('../../frontend/src') {
+        include 'cet4ListeningCues.json', 'cet6ListeningCues.json', 'readingParagraphs.json'
+    }
+    into layout.buildDirectory.dir('generated/studyAssets')
+}
+
+tasks.named('preBuild').configure { dependsOn('prepareStudyAssets') }
